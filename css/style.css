@@ -1,0 +1,8 @@
+.par{
+    text-align: right;}
+.segunda{
+    text-align-last: left;
+}
+.tabla2, th, td{
+    border:1px, double, black;
+}
